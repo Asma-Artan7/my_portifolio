@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asma Artan | IT Student & Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of Asma Artan, ICT student at Frantz Fanon University and aspiring software developer.">
+<link rel="icon" href="assets/icons/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#home">AA</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<button id="theme" aria-label="Toggle dark or light mode"><i data-lucide="sun-moon"></i></button>
+</header>
+<main>
+<section id="home" class="hero">
+<div><p class="hello">Hello, I’m</p><h1>Asma<br>Artan</h1><p class="role">IT Student | Aspiring Software Developer</p>
+<p>I am an Information and Communication Technology student with a strong interest in software development and modern web technologies. I enjoy building practical applications, exploring new technologies, and continuously improving my technical skills.</p>
+<p>My goal is to transform creative ideas into meaningful digital solutions through learning, innovation, and hands-on development.</p>
+<div class="row"><a class="btn" href="#projects">Explore my work</a><a class="btn alt" href="cv.pdf" download>Download CV</a><a class="btn alt" href="#contact">Contact me</a></div>
+<div class="row social"><a data-link="github">GitHub</a><a data-link="linkedin">LinkedIn</a><a data-link="email">Email</a></div></div>
+<figure><img src="images/profile.jpg" alt="Portrait of Asma Artan"></figure>
+</section>
+<section id="about" class="split"><h2>About me</h2><div>
+<blockquote>“I want to learn by building things that are useful to people.”</blockquote>
+<p>I am a final-year ICT student with a growing focus on software development.</p>
+<dl><dt>Strengths</dt><dd>Curiosity, willingness to learn, and turning ideas into practical projects.</dd><dt>Goal</dt><dd>To become a software developer who creates meaningful digital experiences.</dd></dl></div></section>
+<section id="skills" class="split"><h2>Skills</h2><div class="skills"><div><h3>Web development</h3><ul><li>HTML5<li>CSS3<li>JavaScript</ul></div><div><h3>Programming languages</h3><ul><li>JavaScript<li>C#</ul></div><div><h3>Frameworks and technologies</h3><ul><li>ASP.NET Web Forms<li class=learn>React.js (Currently Learning)</ul></div><div><h3>Database management</h3><ul><li>Microsoft SQL Server<li>MongoDB</ul></div><div><h3>Development tools</h3><ul><li>Visual Studio Code<li>Visual Studio<li>Git<li>GitHub</ul></div><div><h3>Professional skills</h3><ul><li>Problem Solving<li>Analytical Thinking<li>Creative Thinking<li>Continuous Learning<li>Team Collaboration</ul></div></div></section>
+<section id="projects"><h2>Featured projects</h2>
+<div class="row" id="filters"><button data-f="all" aria-pressed="true">All</button><button data-f="application" aria-pressed="false">Application</button><button data-f="management" aria-pressed="false">Management</button></div>
+<div id="list"></div>
+<div class="gh"><h3>From my GitHub</h3>
+<div class="row"><input id="gh-search" type="search" placeholder="Search repositories" aria-label="Search repositories"><select id="gh-cat" aria-label="Filter by category"></select><select id="gh-lang" aria-label="Filter by language"></select><button id="gh-refresh">Refresh projects</button></div>
+<p id="gh-status" role="status"></p><div id="gh-list"></div>
+<noscript><a href="https://github.com/Asma-Artan7">See my repositories on GitHub</a></noscript></div></section>
+<section id="certificates"><h2>Certificates and achievements</h2><div class="certs"><button class="cert"><img src="images/certificates/diploma-ict.jpg" alt="Diploma in ICT certificate"><b>Diploma in ICT</b><span>Tanaad Computer Science College, 29 April 2025</span><em>View certificate</em></button><button class="cert"><img src="images/certificates/computer-application.jpg" alt="Diploma in Computer Application certificate"><b>Diploma in Computer Application</b><span>Tanaad Computer Science College, December 2023</span><em>View certificate</em></button><button class="cert"><img src="images/certificates/secondary.jpg" alt="Certificate of Secondary Education certificate"><b>Certificate of Secondary Education</b><span>Somaliland National Examination and Certification Board, 18 September 2023</span><em>View certificate</em></button></div></section>
+<section id="education" class="split"><h2>Education</h2><div class="time"><h3>Frantz Fanon University</h3><p><b>Bachelor’s Degree in Information and Communication Technology (ICT)</b></p>
+<p>I am currently pursuing my studies in Information and Communication Technology, developing a strong foundation in computing, programming, database management, and software development.</p>
+<p>My academic journey continues to strengthen my technical knowledge, analytical thinking, and problem-solving abilities while preparing me for a career in the technology industry.</p>
+<p>Academic Status: Final-Year Student</p></div></section>
+<section id="contact" class="split"><div><h2>Let’s talk</h2><p>This form is a demonstration with no server. It opens your email app with the message filled in; you press send there.</p><div class="row social"><a data-link="github">GitHub</a><a data-link="linkedin">LinkedIn</a><a data-link="email">Email</a></div></div>
+<form id="form"><label>Full name<input name="name" required></label><label>Email<input name="email" type="email" required></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn">Send message</button><p id="status" role="status"></p></form></section>
+</main>
+<footer><a class="logo" href="#home">AA</a><span>© <span id="year"></span> Asma Artan</span><a href="#home">Back to top</a></footer>
+<dialog id="modal"><button id="close">Close</button><img alt="Certificate preview"></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/github.js"></script>
+</body></html>
